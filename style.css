@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:#f6f7fb;color:#222;line-height:1.6;font-size:15px}
+.hd{background:#2b4a7a;color:#fff;padding:16px 14px}
+.hd h1{font-size:1.15rem;margin:0 0 4px}
+.hd p{margin:0;font-size:.8rem;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:10px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:1.05rem;margin:0 0 8px;border-left:4px solid #2b4a7a;padding-left:8px}
+h3{font-size:.95rem;margin:16px 0 6px;color:#2b4a7a}
+label{display:block;margin:10px 0;font-size:.88rem}
+label.chk{display:flex;gap:8px;align-items:flex-start}
+input[type=number],select{display:block;width:100%;margin-top:4px;padding:9px;font-size:16px;border:1px solid #c5cad6;border-radius:6px;background:#fff}
+input[type=checkbox]{margin-top:4px}
+.badge{display:inline-block;background:#fff3cd;color:#7a5b00;border-radius:10px;padding:0 8px;font-size:.7rem;white-space:nowrap}
+.note{font-size:.78rem;color:#555}
+.btn{background:#2b4a7a;color:#fff;border:0;border-radius:6px;padding:9px 14px;font-size:.9rem;cursor:pointer;margin-top:8px}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sbox{background:#eef3fb;border-radius:8px;padding:10px}
+.sbox span{display:block;font-size:.75rem;color:#444}
+.sbox strong{display:block;font-size:1.2rem;font-variant-numeric:tabular-nums;word-break:break-all}
+.tbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:.85rem}
+.tbl th,.tbl td{border-bottom:1px solid #e3e6ee;padding:7px 4px;text-align:left}
+.tbl td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alerts,.check,.links{padding-left:0;list-style:none;margin:0}
+.alerts li{padding:9px 10px;border-radius:6px;margin-bottom:8px;font-size:.85rem}
+.alerts .danger{background:#fde8e8;border-left:4px solid #c62828}
+.alerts .warn{background:#fff6dc;border-left:4px solid #e0a800}
+.alerts .info{background:#e8f1fd;border-left:4px solid #2b6fd6}
+.check li,.links li{padding:6px 0;border-bottom:1px solid #eee;font-size:.85rem}
+.disc{font-size:.78rem;color:#444}
+a{color:#1a5fb4;word-break:break-all}
+.hidden{display:none}
+@media(max-width:420px){.sum{grid-template-columns:1fr}}
